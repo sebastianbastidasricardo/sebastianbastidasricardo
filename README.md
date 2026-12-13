@@ -19,7 +19,7 @@ I'm a Full Stack Developer from Cali, Colombia. I build web apps with React, Typ
     <td width="50%" valign="top">
       <a href="https://sata-landing.vercel.app"><img src="images/sata.jpg" alt="SATA: dashboard with temperature and humidity readings"></a>
       <h3>SATA</h3>
-      <p>An early warning web app for crops. It reads LoRaWAN sensors, uses Google Gemini to estimate botrytis risk 48 to 72 hours ahead, and alerts the team by Telegram and email.</p>
+      <p>An early warning web app for crops. A rules engine flags botrytis and frost risk from temperature and humidity, and alerts the team on Telegram. Designed for LoRaWAN sensors and tested with simulated readings.</p>
       <p><a href="https://sata-landing.vercel.app">See how it works</a> · <a href="https://github.com/sebastianbastidasricardo/sata-aapp-ai">Code</a></p>
     </td>
   </tr>
