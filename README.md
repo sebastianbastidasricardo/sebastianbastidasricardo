@@ -1,4 +1,4 @@
-<a href="https://sebastianbastidas.pages.dev"><img src="images/banner.png" alt="Sebastián Bastidas, Full Stack Developer and AI Agents" width="100%"></a>
+<a href="https://sebastianbastidas.pages.dev"><img src="images/banner.png" alt="Sebastian Bastidas, Full Stack Developer and AI Agents" width="100%"></a>
 
 I'm a Full Stack Developer from Cali, Colombia. I build web apps with React, TypeScript and Node.js, and I add AI agents where they save people real work.
 
