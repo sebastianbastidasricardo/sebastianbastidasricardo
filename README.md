@@ -49,5 +49,6 @@ I'm a Full Stack Developer from Cali, Colombia. I build web apps with React, Typ
 ## Certifications
 
 - [Microsoft Applied Skills: Develop an agent with integrated tools](https://learn.microsoft.com/en-us/users/sebastianbastidas-2708/credentials/69504225370c0f70), 2026
+- [AI Skills Fest 2026](https://www.credly.com/badges/d856a520-be07-4096-92ae-f8194c22b3ac/public_url), Microsoft badge on Credly, 2026
 - [Agile Project Management](https://courses.edx.org/certificates/f3609c9b900245aeaf346db04e8bfd19), Pontificia Universidad Javeriana, 2026
 - [English C1](https://cert.efset.org/en/JbVz9b), EF SET
